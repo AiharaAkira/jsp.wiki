@@ -1,0 +1,82 @@
+jsp
+
+​
+
+(java server page(programing))
+
+​
+
+(java servlet page)라고 이해하는게 편함
+
+​
+
+Html베이스에다가 자바코드를 넣는 형태로 작업 -> 서블릿 노가다 보다 작업이 편해짐
+
+톰캣이 서블릿으로 바꿔서 실행
+
+​
+
+<% %> : 자바코드 작성가능, 메소드작성 불가능
+
+<%= %>: 자바코드 값 얻어오기
+
+<%! %>: 자바코드 선언, 메소드 선언 가능
+
+
+
+
+
+<%
+ 	int a = 10+20;
+ %>
+ <h1><%= a%></h1>
+ 
+ <form action="o.jsp">
+ x : <input name="x">
+ y : <input name="y">
+ <button>계산</button>
+ </form>
+
+
+
+```
+
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<%!
+	public int getGob(int x, int y){
+	return x * y;
+}
+%>
+
+<%
+	//값 받기
+	int x = Integer.parseInt(request.getParameter("x")); 
+	int y = Integer.parseInt(request.getParameter("y"));
+	
+	int hab = x+y;
+	int cha = x-y;
+	
+%>
+
+
+<%if(hab > 10 ){%>
+
+<h1><%= x %> + <%= y %> = <%= hab %></h1>
+<h1><%= x %> - <%= y %> = <%= cha %></h1>
+<h1><%= x %> * <%= y %> = <%= getGob(x,y) %></h1>
+
+<% }	%>
+</body>
+</html>
+​
+```
+
+
