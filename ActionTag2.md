@@ -1,4 +1,4 @@
-(1) parameter
+# (1) parameter
 
 html 에서 만든 값
 
@@ -12,7 +12,8 @@ second에서 만든 c를 third로 가져가고 싶음
 
 자동이동 시리즈 3개
 
-1.redirect - 그전의 값을 쓸필요가 없을때(홈페이지 개선중)
+## 1.redirect 
+- 그전의 값을 쓸필요가 없을때(홈페이지 개선중)
 ```
 
 ﻿response.sendRedirect("third.jsp")
@@ -21,7 +22,7 @@ second에서 만든 c를 third로 가져가고 싶음
 
 ​
 
-2.forward
+## 2.forward
 
 first에서 second로 넘어올때 요청한 정보를 third까지 넘겨줌
 
@@ -44,7 +45,8 @@ forward는 request에 값이 실려서 넘어오는건데 그 request를 같이 
 
 ​
 
-3. include(어떤 jsp속에 다른 jsp포함)
+## 3. include
+(어떤 jsp속에 다른 jsp포함)
 
 ```
 RequestDispatcher rd = request.getRequestDispatcher("third.jsp");
@@ -63,7 +65,7 @@ rd.include(request, response);
 
 ​
 
-(2)attribute
+# (2)attribute
 
 java에서 만든 값
 
